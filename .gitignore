@@ -1,0 +1,14 @@
+# Python temporários
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Ambiente Virtual
+venv/
+.venv/
+
